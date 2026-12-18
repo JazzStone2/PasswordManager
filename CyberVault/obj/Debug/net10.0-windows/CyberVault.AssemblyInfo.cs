@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CyberVault")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+59b793dd89b556b4b60dae0c1e2fe47eafd0b7b2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+36a8dc8199ac6b07a1250755d0eed61a99d38b5d")]
 [assembly: System.Reflection.AssemblyProductAttribute("CyberVault")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CyberVault")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

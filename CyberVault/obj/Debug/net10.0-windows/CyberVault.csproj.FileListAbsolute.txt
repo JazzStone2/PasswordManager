@@ -1,3 +1,8 @@
+C:\Users\jazzs\OneDrive\Desktop\PasswordManager\CyberVault\bin\Debug\net10.0-windows\CyberVault.exe
+C:\Users\jazzs\OneDrive\Desktop\PasswordManager\CyberVault\bin\Debug\net10.0-windows\CyberVault.deps.json
+C:\Users\jazzs\OneDrive\Desktop\PasswordManager\CyberVault\bin\Debug\net10.0-windows\CyberVault.runtimeconfig.json
+C:\Users\jazzs\OneDrive\Desktop\PasswordManager\CyberVault\bin\Debug\net10.0-windows\CyberVault.dll
+C:\Users\jazzs\OneDrive\Desktop\PasswordManager\CyberVault\bin\Debug\net10.0-windows\CyberVault.pdb
 C:\Users\jazzs\OneDrive\Desktop\PasswordManager\CyberVault\obj\Debug\net10.0-windows\MainWindow.baml
 C:\Users\jazzs\OneDrive\Desktop\PasswordManager\CyberVault\obj\Debug\net10.0-windows\Views\VaultWindow.baml
 C:\Users\jazzs\OneDrive\Desktop\PasswordManager\CyberVault\obj\Debug\net10.0-windows\MainWindow.g.cs
@@ -10,11 +15,6 @@ C:\Users\jazzs\OneDrive\Desktop\PasswordManager\CyberVault\obj\Debug\net10.0-win
 C:\Users\jazzs\OneDrive\Desktop\PasswordManager\CyberVault\obj\Debug\net10.0-windows\CyberVault.AssemblyInfo.cs
 C:\Users\jazzs\OneDrive\Desktop\PasswordManager\CyberVault\obj\Debug\net10.0-windows\CyberVault.csproj.CoreCompileInputs.cache
 C:\Users\jazzs\OneDrive\Desktop\PasswordManager\CyberVault\obj\Debug\net10.0-windows\CyberVault.sourcelink.json
-C:\Users\jazzs\OneDrive\Desktop\PasswordManager\CyberVault\bin\Debug\net10.0-windows\CyberVault.exe
-C:\Users\jazzs\OneDrive\Desktop\PasswordManager\CyberVault\bin\Debug\net10.0-windows\CyberVault.deps.json
-C:\Users\jazzs\OneDrive\Desktop\PasswordManager\CyberVault\bin\Debug\net10.0-windows\CyberVault.runtimeconfig.json
-C:\Users\jazzs\OneDrive\Desktop\PasswordManager\CyberVault\bin\Debug\net10.0-windows\CyberVault.dll
-C:\Users\jazzs\OneDrive\Desktop\PasswordManager\CyberVault\bin\Debug\net10.0-windows\CyberVault.pdb
 C:\Users\jazzs\OneDrive\Desktop\PasswordManager\CyberVault\obj\Debug\net10.0-windows\CyberVault.dll
 C:\Users\jazzs\OneDrive\Desktop\PasswordManager\CyberVault\obj\Debug\net10.0-windows\refint\CyberVault.dll
 C:\Users\jazzs\OneDrive\Desktop\PasswordManager\CyberVault\obj\Debug\net10.0-windows\CyberVault.pdb
